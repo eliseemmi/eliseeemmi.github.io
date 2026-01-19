@@ -1,0 +1,51 @@
+
+img{
+  max-width: 220px;
+  float: left;
+}
+
+.tableau{
+border-collapse: collapse;
+min-width: 600px;
+width: auto;
+box-shadow: 0 5px 50px rgba( 0,0,0,0.15) ;
+cursor: pointer;
+margin: 100px auto;
+border: 2px solide white;
+}
+
+thead tr{
+  background-color: rgba(0, 0, 0, 0.014)
+  ;
+  color: #fff;
+  text-align: left;
+}
+th, td{
+  padding: 15px 20px;
+
+}
+tr, th, td{
+  border:1px solid #fff;
+
+}
+tbody, tr: :nth-child(even){
+background-color: #f3f3f3
+}
+
+body{
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+    display: flex;
+      justify-content: center;
+    background: fff;
+}
+section.top-page{
+    background: url('../image/arrière\ plan.jpg');
+    background-size: cover;
+     }
+header.header img{
+    width:150px ;
+     }
+
+     
